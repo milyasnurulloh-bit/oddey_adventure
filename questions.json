@@ -1,0 +1,568 @@
+{
+  "mutant_1": [
+	{
+	  "q": "Apa ibu kota Provinsi Jawa Timur?",
+	  "answer": "Surabaya",
+	  "wrong": [
+		"Malang",
+		"Jombang",
+        "Kediri"
+	  ]
+	},
+	{
+	  "q": "Berapa hasil 12 × 8?",
+	  "answer": "96",
+	  "wrong": [
+		"86",
+		"108",
+        "88"
+	  ]
+	},
+	{
+	  "q": "Planet yang paling dekat dengan Matahari adalah...",
+	  "answer": "Merkurius",
+	  "wrong": [
+		"Venus",
+		"Mars",
+        "Bumi"
+	  ]
+	},
+	{
+	  "q": "Berapa hasil 144 ÷ 12?",
+	  "answer": "12",
+	  "wrong": [
+		"11",
+		"14",
+        "13"
+	  ]
+	},
+	{
+	  "q": "Mamalia yang dapat terbang adalah...",
+	  "answer": "Kelelawar",
+	  "wrong": [
+		"Burung hantu",
+		"Elang",
+        "Capung"
+	  ]
+	},
+	{
+	  "q": "Organ yang berfungsi memompa darah ke seluruh tubuh adalah...",
+	  "answer": "Jantung",
+	  "wrong": [
+		"Paru-paru",
+		"Hati",
+        "Ginjal"
+	  ]
+	},
+	{
+	  "q": "Wujud air ketika membeku adalah...",
+	  "answer": "Padat",
+	  "wrong": [
+		"Cair",
+		"Gas",
+        "Plasma"
+	  ]
+	},
+	{
+	  "q": "Ibu kota negara Jepang adalah...",
+	  "answer": "Tokyo",
+	  "wrong": [
+		"Seoul",
+		"Beijing",
+        "Bangkok"
+	  ]
+	},
+	{
+	  "q": "Benda yang dapat ditarik oleh magnet adalah...",
+	  "answer": "Paku besi",
+	  "wrong": [
+		"Kayu",
+		"Plastik",
+        "Kaca"
+	  ]
+	},
+	{
+	  "q": "Satu kilometer sama dengan berapa meter?",
+	  "answer": "1.000 meter",
+	  "wrong": [
+		"100 meter",
+		"10.000 meter",
+        "500 meter"
+	  ]
+	},
+	{
+	  "q": "Hewan yang menghasilkan benang untuk kain sutra adalah...",
+	  "answer": "Ulat sutra",
+	  "wrong": [
+		"Lebah",
+		"Semut",
+        "Belalang"
+	  ]
+	},
+	{
+	  "q": "Fungsi utama akar pada tumbuhan adalah...",
+	  "answer": "Menyerap air dan mineral",
+	  "wrong": [
+		"Melakukan fotosintesis",
+		"Menghasilkan biji",
+        "Menghasilkan bunga"
+	  ]
+	},
+	{
+	  "q": "Satelit alami milik planet Bumi adalah...",
+	  "answer": "Bulan",
+	  "wrong": [
+		"Phobos",
+		"Titan",
+        "Europa"
+	  ]
+	},
+	{
+	  "q": "Bangun datar dengan tiga sisi disebut...",
+	  "answer": "Segitiga",
+	  "wrong": [
+		"Persegi",
+		"Lingkaran",
+        "Trapesium"
+	  ]
+	},
+	{
+	  "q": "Berapa hasil 9 − 4?",
+	  "answer": "5",
+	  "wrong": [
+		"3",
+		"4",
+        "6"
+	  ]
+	},
+	{
+	  "q": "Hewan yang hidup di air dan bernapas dengan insang adalah...",
+	  "answer": "Ikan",
+	  "wrong": [
+		"Kucing",
+		"Ayam",
+        "Kupu-kupu"
+	  ]
+	},
+	{
+	  "q": "Dalam satu jam terdapat berapa menit?",
+	  "answer": "60 menit",
+	  "wrong": [
+		"30 menit",
+		"45 menit",
+        "100 menit"
+	  ]
+	}
+  ],
+  "mutant_2": [
+	{
+	  "q": "Lambang kimia untuk air adalah...",
+	  "answer": "H2O",
+	  "wrong": [
+		"CO2",
+		"O2",
+        "NaCl"
+	  ]
+	},
+	{
+	  "q": "Gunung tertinggi di Indonesia adalah...",
+	  "answer": "Puncak Jaya",
+	  "wrong": [
+		"Semeru",
+		"Rinjani",
+        "Kerinci"
+	  ]
+	},
+	{
+	  "q": "Indonesia memproklamasikan kemerdekaan pada tahun...",
+	  "answer": "1945",
+	  "wrong": [
+		"1944",
+		"1949",
+        "1950"
+	  ]
+	},
+	{
+	  "q": "Alat musik tradisional dari bambu yang berasal dari Jawa Barat adalah...",
+	  "answer": "Angklung",
+	  "wrong": [
+		"Sasando",
+		"Tifa",
+        "Kolintang"
+	  ]
+	},
+	{
+	  "q": "Jumlah besar sudut dalam sebuah segitiga adalah...",
+	  "answer": "180°",
+	  "wrong": [
+		"90°",
+		"360°",
+        "270°"
+	  ]
+	},
+	{
+	  "q": "Samudra terluas di dunia adalah...",
+	  "answer": "Samudra Pasifik",
+	  "wrong": [
+		"Samudra Atlantik",
+		"Samudra Hindia",
+        "Samudra Arktik"
+	  ]
+	},
+	{
+	  "q": "Proses tumbuhan membuat makanan dengan bantuan cahaya matahari disebut...",
+	  "answer": "Fotosintesis",
+	  "wrong": [
+		"Respirasi",
+		"Transpirasi",
+        "Evaporasi"
+	  ]
+	},
+	{
+	  "q": "Bunyi sila pertama Pancasila adalah...",
+	  "answer": "Ketuhanan Yang Maha Esa",
+	  "wrong": [
+		"Kemanusiaan yang adil dan beradab",
+		"Persatuan Indonesia",
+        "Keadilan sosial bagi seluruh rakyat Indonesia"
+	  ]
+	},
+	{
+	  "q": "Benua terbesar di dunia adalah...",
+	  "answer": "Asia",
+	  "wrong": [
+		"Afrika",
+		"Amerika",
+        "Eropa"
+	  ]
+	},
+	{
+	  "q": "Jumlah hari dalam satu tahun kabisat adalah...",
+	  "answer": "366",
+	  "wrong": [
+		"365",
+		"364",
+        "367"
+	  ]
+	},
+	{
+	  "q": "Pencipta lagu Indonesia Raya adalah...",
+	  "answer": "W.R. Supratman",
+	  "wrong": [
+		"Ismail Marzuki",
+		"C. Simanjuntak",
+        "H. Mutahar"
+	  ]
+	},
+	{
+	  "q": "Rumah adat Joglo berasal dari daerah...",
+	  "answer": "Jawa",
+	  "wrong": [
+		"Sumatera Barat",
+		"Bali",
+        "Papua"
+	  ]
+	},
+	{
+	  "q": "Candi Buddha terbesar di dunia, Borobudur, terletak di dekat kota...",
+	  "answer": "Magelang",
+	  "wrong": [
+		"Malang",
+		"Mojokerto",
+        "Klaten"
+	  ]
+	},
+	{
+	  "q": "Alat yang digunakan untuk mengukur suhu adalah...",
+	  "answer": "Termometer",
+	  "wrong": [
+		"Barometer",
+		"Speedometer",
+        "Higrometer"
+	  ]
+	},
+	{
+	  "q": "Hewan yang berkembang biak dengan cara bertelur disebut...",
+	  "answer": "Ovipar",
+	  "wrong": [
+		"Vivipar",
+		"Ovovivipar",
+        "Herbivora"
+	  ]
+	},
+	{
+	  "q": "Perubahan wujud dari cair menjadi gas disebut...",
+	  "answer": "Menguap",
+	  "wrong": [
+		"Membeku",
+		"Mencair",
+        "Mengembun"
+	  ]
+	},
+	{
+	  "q": "Perbandingan 2 : 3 senilai dengan...",
+	  "answer": "4 : 6",
+	  "wrong": [
+		"3 : 4",
+		"2 : 6",
+        "6 : 4"
+	  ]
+	},
+	{
+	  "q": "Organisasi negara-negara di kawasan Asia Tenggara dikenal dengan singkatan...",
+	  "answer": "ASEAN",
+	  "wrong": [
+		"OPEC",
+		"PBB",
+        "APEC"
+	  ]
+	},
+	{
+	  "q": "Mata uang negara Jepang adalah...",
+	  "answer": "Yen",
+	  "wrong": [
+		"Won",
+		"Yuan",
+        "Baht"
+	  ]
+	}
+  ],
+  "mutant_3": [
+	{
+	  "q": "Berapa hasil 25 + 38 × 2?",
+	  "answer": "101",
+	  "wrong": [
+		"126",
+		"116",
+        "91"
+	  ]
+	},
+	{
+	  "q": "Gas yang dibutuhkan manusia untuk bernapas adalah...",
+	  "answer": "Oksigen",
+	  "wrong": [
+		"Nitrogen",
+		"Karbon dioksida",
+        "Hidrogen"
+	  ]
+	},
+	{
+	  "q": "Berapa hasil akar kuadrat dari 81?",
+	  "answer": "9",
+	  "wrong": [
+		"7",
+		"8",
+        "18"
+	  ]
+	},
+	{
+	  "q": "Berapa 15% dari 200?",
+	  "answer": "30",
+	  "wrong": [
+		"15",
+		"20",
+        "35"
+	  ]
+	},
+	{
+	  "q": "Satuan gaya dalam sistem SI adalah...",
+	  "answer": "Newton",
+	  "wrong": [
+		"Joule",
+		"Watt",
+        "Pascal"
+	  ]
+	},
+	{
+	  "q": "Berapa hasil 7² + 3²?",
+	  "answer": "58",
+	  "wrong": [
+		"52",
+		"64",
+        "40"
+	  ]
+	},
+	{
+	  "q": "Kecepatan dihitung dengan membagi jarak dengan...",
+	  "answer": "Waktu",
+	  "wrong": [
+		"Massa",
+		"Gaya",
+        "Volume"
+	  ]
+	},
+	{
+	  "q": "Bilangan prima yang paling kecil adalah...",
+	  "answer": "2",
+	  "wrong": [
+		"0",
+		"1",
+        "3"
+	  ]
+	},
+	{
+	  "q": "Luas persegi dengan panjang sisi 9 cm adalah...",
+	  "answer": "81 cm²",
+	  "wrong": [
+		"36 cm²",
+		"18 cm²",
+        "72 cm²"
+	  ]
+	},
+	{
+	  "q": "Berapa hasil 1000 − 375?",
+	  "answer": "625",
+	  "wrong": [
+		"725",
+		"635",
+        "675"
+	  ]
+	},
+	{
+	  "q": "Jika 3x + 5 = 20, nilai x adalah...",
+	  "answer": "5",
+	  "wrong": [
+		"3",
+		"4",
+        "6"
+	  ]
+	},
+	{
+	  "q": "Zat dengan pH kurang dari 7 bersifat...",
+	  "answer": "Asam",
+	  "wrong": [
+		"Basa",
+		"Netral",
+        "Garam"
+	  ]
+	},
+	{
+	  "q": "Rumus luas lingkaran adalah...",
+	  "answer": "πr²",
+	  "wrong": [
+		"2πr",
+		"πd",
+        "s × s"
+	  ]
+	}
+  ],
+  "mutant_4": [
+	{
+	  "q": "Godot Engine menggunakan bahasa skrip bawaan bernama...",
+	  "answer": "GDScript",
+	  "wrong": [
+		"Pascal",
+		"COBOL",
+        "Fortran"
+	  ]
+	},
+	{
+	  "q": "Jika f(x) = 2x + 3, nilai f(4) adalah...",
+	  "answer": "11",
+	  "wrong": [
+		"8",
+		"10",
+        "14"
+	  ]
+	},
+	{
+	  "q": "Turunan pertama dari f(x) = x² adalah...",
+	  "answer": "2x",
+	  "wrong": [
+		"x",
+		"x²",
+        "2"
+	  ]
+	},
+	{
+	  "q": "Nilai sin 30° adalah...",
+	  "answer": "1/2",
+	  "wrong": [
+		"1",
+		"√2/2",
+        "√3/2"
+	  ]
+	},
+	{
+	  "q": "Hukum Newton II dirumuskan sebagai...",
+	  "answer": "F = m × a",
+	  "wrong": [
+		"F = m ÷ a",
+		"F = m + a",
+        "F = a ÷ m"
+	  ]
+	},
+	{
+	  "q": "Proses pembelahan sel yang menghasilkan dua sel anak identik disebut...",
+	  "answer": "Mitosis",
+	  "wrong": [
+		"Meiosis",
+		"Fertilisasi",
+        "Mutasi"
+	  ]
+	},
+	{
+	  "q": "Jika log₁₀ 100 = x, nilai x adalah...",
+	  "answer": "2",
+	  "wrong": [
+		"1",
+		"10",
+        "100"
+	  ]
+	},
+	{
+	  "q": "Ikatan kimia akibat pemakaian pasangan elektron bersama disebut...",
+	  "answer": "Ikatan kovalen",
+	  "wrong": [
+		"Ikatan ion",
+		"Ikatan logam",
+        "Ikatan hidrogen"
+	  ]
+	},
+	{
+	  "q": "Dalam ekonomi, kenaikan harga barang secara umum dan terus-menerus disebut...",
+	  "answer": "Inflasi",
+	  "wrong": [
+		"Deflasi",
+		"Devaluasi",
+        "Resesi"
+	  ]
+	},
+	{
+	  "q": "Hasil integral dari 2x terhadap x adalah...",
+	  "answer": "x² + C",
+	  "wrong": [
+		"2 + C",
+		"2x² + C",
+        "x + C"
+	  ]
+	},
+	{
+	  "q": "Dalam genetika, alel yang menutupi ekspresi alel lain disebut...",
+	  "answer": "Dominan",
+	  "wrong": [
+		"Resesif",
+		"Intermediet",
+        "Mutagen"
+	  ]
+	},
+	{
+	  "q": "Reaksi oksidasi ditandai dengan...",
+	  "answer": "Pelepasan elektron",
+	  "wrong": [
+		"Penerimaan elektron",
+		"Penerimaan proton saja",
+        "Penurunan bilangan oksidasi"
+	  ]
+	},
+	{
+	  "q": "Jika peluang suatu kejadian adalah 0,25, persentasenya adalah...",
+	  "answer": "25%",
+	  "wrong": [
+		"2,5%",
+		"40%",
+        "75%"
+	  ]
+	}
+  ]
+}
